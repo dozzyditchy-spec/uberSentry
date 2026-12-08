@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RideSentry</string>
+    <string name="accessibility_service_label">RideSentry Screen Evaluator</string>
+    <string name="accessibility_service_description">Reads upfront ride offer cards on screen to calculate estimated hourly earnings and tap Accept or Decline based on your threshold.</string>
+</resources>
